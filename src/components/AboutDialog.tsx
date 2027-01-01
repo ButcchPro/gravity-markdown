@@ -19,7 +19,7 @@ export function AboutDialog({ open, onClose, appVersion }: AboutDialogProps) {
   };
 
   return (
-    <Dialog open={open} onClose={onClose} hasCloseButton size="s">
+    <Dialog open={open} onOpenChange={(nextOpen) => { if (!nextOpen) onClose(); }} hasCloseButton maxWidth="s">
       <Dialog.Body>
         <div className="about-content">
           <div className="about-title">

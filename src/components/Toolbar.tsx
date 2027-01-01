@@ -1,4 +1,5 @@
-import { Button, Text, Icon, DropdownMenu } from '@gravity-ui/uikit';
+import { Button, Text, Icon } from '@gravity-ui/uikit';
+import { DropdownMenu } from '@gravity-ui/uikit/legacy';
 import {
   FolderOpen, FloppyDisk, FileArrowUp, Moon, Sun, Palette,
   ArrowDownToSquare, ArrowUpFromSquare, CircleInfo,

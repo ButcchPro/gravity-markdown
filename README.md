@@ -26,15 +26,22 @@
 Download the latest version of GravityMD for your platform:
 
 *   💻 **Windows (x64)**:
-    *   [MSI Installer](https://github.com/ButcchPro/gravity-markdown/releases/download/v1.1.1/gravitymd_1.1.1_x64_en-US.msi)
-    *   [NSIS (EXE) Setup](https://github.com/ButcchPro/gravity-markdown/releases/download/v1.1.1/gravitymd_1.1.1_x64-setup.exe)
+    *   [MSI Installer](https://github.com/ButcchPro/gravity-markdown/releases/download/v2.0.0/gravitymd_2.0.0_x64_en-US.msi)
+    *   [NSIS (EXE) Setup](https://github.com/ButcchPro/gravity-markdown/releases/download/v2.0.0/gravitymd_2.0.0_x64-setup.exe)
 *   💻 **Windows (ARM64)**:
-    *   [MSI Installer](https://github.com/ButcchPro/gravity-markdown/releases/download/v1.1.1/gravitymd_1.1.1_arm64_en-US.msi)
-    *   [NSIS (EXE) Setup](https://github.com/ButcchPro/gravity-markdown/releases/download/v1.1.1/gravitymd_1.1.1_arm64-setup.exe)
+    *   [MSI Installer](https://github.com/ButcchPro/gravity-markdown/releases/download/v2.0.0/gravitymd_2.0.0_arm64_en-US.msi)
+    *   [NSIS (EXE) Setup](https://github.com/ButcchPro/gravity-markdown/releases/download/v2.0.0/gravitymd_2.0.0_arm64-setup.exe)
 *   🍎 **macOS (Universal)**:
-    *   [DMG Image](https://github.com/ButcchPro/gravity-markdown/releases/download/v1.1.1/gravitymd_1.1.1_universal.dmg)
+    *   [DMG Image](https://github.com/ButcchPro/gravity-markdown/releases/download/v2.0.0/gravitymd_2.0.0_universal.dmg)
 
 👉 Or visit the **[Releases Page](https://github.com/ButcchPro/gravity-markdown/releases/latest)** to view all versions and changelogs.
+
+## 🆕 What's New in 2.0.0
+
+*   **Engine 16.0.0** — migrated to the Gravity UI markdown editor v16 with UIKit 8, Diplodoc Transform 5 and markdown-it 15; Mermaid and LaTeX now ship as separate extension packages.
+*   **Better tables** — cell selection, copy/cut/paste and merge/split for Markdown and YFM tables, horizontal and vertical cell alignment, cell attributes and backgrounds.
+*   **Cleaner Markdown** — image sizes are written as attributes, YFM notes/cuts keep empty titles intact, and block formulas, tables and `<br>` round-trip without phantom columns or lost rows.
+*   **Quality** — 234 automated tests (logic + UI), SonarQube 0 issues, dependency audit with 0 critical advisories.
 
 ## 🆕 What's New in 1.1.1
 
@@ -107,7 +114,7 @@ This release is a desktop-craft pass: the editor got a document identity, a keyb
 
 *   **Core**: [Tauri 2.x](https://tauri.app/) (Rust backend for OS integration, window management, and filesystem access)
 *   **Frontend**: React 19 + TypeScript + Vite
-*   **Editor**: [@gravity-ui/markdown-editor](https://github.com/gravity-ui/markdown-editor)
+*   **Editor**: [@gravity-ui/markdown-editor](https://github.com/gravity-ui/markdown-editor) v16 (UIKit 8, Diplodoc Transform 5, markdown-it 15)
 *   **Design System**: [@gravity-ui/uikit](https://gravity-ui.com/) & [@gravity-ui/navigation](https://github.com/gravity-ui/navigation)
 *   **Document Parsers**: `mammoth` (DOCX import), `turndown` (HTML to Markdown), `docx` (DOCX export), `xlsx` (SheetJS for Excel import)
 
@@ -118,7 +125,7 @@ This release is a desktop-craft pass: the editor got a document identity, a keyb
 ### Prerequisites
 
 Ensure you have the following installed on your Windows machine:
-1.  **Node.js** (v18 or higher) & **npm**
+1.  **Node.js** (v24 or higher) & **npm** (11.5.1 or higher — required by `@diplodoc/transform` 5)
 2.  **Rust** (via [rustup.rs](https://rustup.rs/))
 3.  **C++ Build Tools** (MSVC compiler, selectable in the Visual Studio Installer under "Desktop development with C++")
 

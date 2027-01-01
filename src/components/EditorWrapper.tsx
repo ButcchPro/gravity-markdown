@@ -1,8 +1,8 @@
 import { useEffect, useRef, useCallback, useImperativeHandle, type Ref } from 'react';
 import { useMarkdownEditor, MarkdownEditorView } from '@gravity-ui/markdown-editor';
 import type { MarkdownEditorMode } from '@gravity-ui/markdown-editor';
-import { LatexExtension } from '@gravity-ui/markdown-editor-latex-extension';
-import { Mermaid } from '@gravity-ui/markdown-editor/extensions/additional/Mermaid/index.js';
+import { LatexExtension } from '@gravity-ui/markdown-editor-yfm-latex-extension/wysiwyg';
+import { Mermaid } from '@gravity-ui/markdown-editor-yfm-mermaid-extension/wysiwyg';
 import { applyTablePasteExtensions } from '../editor/tablePaste';
 import { sanitizeYfmTables, type YfmConversionResult } from '../utils/yfmTable';
 import { canonicalizePipeTables } from '../utils/pipeCanonical';

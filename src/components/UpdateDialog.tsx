@@ -14,7 +14,7 @@ interface UpdateDialogProps {
 
 export function UpdateDialog({ open, latest, current, onSkip, onClose }: UpdateDialogProps) {
   return (
-    <Dialog open={open} onClose={onClose} hasCloseButton size="s">
+    <Dialog open={open} onOpenChange={(nextOpen) => { if (!nextOpen) onClose(); }} hasCloseButton maxWidth="s">
       <Dialog.Header caption="Update Available" />
       <Dialog.Body>
         <div className="update-dialog-body">

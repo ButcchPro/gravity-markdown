@@ -9,7 +9,7 @@
  *    HTML tables) and require a strict thead/tbody model. The override
  *    falls back to standard align attributes / style.textAlign.
  */
-import type { ExtensionBuilder } from '@gravity-ui/markdown-editor';
+import type { ExtensionBuilder } from '@gravity-ui/markdown-editor/wysiwyg/core';
 import { Plugin } from 'prosemirror-state';
 import { Slice } from 'prosemirror-model';
 import TurndownService from 'turndown';

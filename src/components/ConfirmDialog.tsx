@@ -27,7 +27,7 @@ interface ConfirmDialogProps {
  */
 export function ConfirmDialog({ open, caption, children, actions, onAction, onClose }: ConfirmDialogProps) {
   return (
-    <Dialog open={open} onClose={onClose} hasCloseButton={false} size="s">
+    <Dialog open={open} onOpenChange={(nextOpen) => { if (!nextOpen) onClose(); }} hasCloseButton={false} maxWidth="s">
       <Dialog.Header caption={caption} />
       <Dialog.Body>
         <div className="confirm-dialog-body">{children}</div>

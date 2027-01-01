@@ -12,7 +12,7 @@ self.onmessage = async (event: MessageEvent<ExportRenderRequest>) => {
   try {
     const MarkdownIt = (await import('markdown-it')).default;
     const { transform } = await import('@diplodoc/latex-extension');
-    const yfmTable = (await import('@diplodoc/transform/lib/plugins/table')).default;
+    const yfmTable = (await import('@diplodoc/transform/plugins/table')).default;
 
     const md = new MarkdownIt({ html: true, linkify: true, breaks: true });
     md.use(transform({ bundle: false, validate: false }), { output: '' });

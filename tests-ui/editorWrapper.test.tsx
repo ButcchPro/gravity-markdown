@@ -19,11 +19,11 @@ vi.mock('@gravity-ui/markdown-editor', () => ({
   MarkdownEditorView: () => <div data-testid="markdown-editor-view" />,
 }));
 
-vi.mock('@gravity-ui/markdown-editor-latex-extension', () => ({
+vi.mock('@gravity-ui/markdown-editor-yfm-latex-extension/wysiwyg', () => ({
   LatexExtension: () => null,
 }));
 
-vi.mock('@gravity-ui/markdown-editor/extensions/additional/Mermaid/index.js', () => ({
+vi.mock('@gravity-ui/markdown-editor-yfm-mermaid-extension/wysiwyg', () => ({
   Mermaid: () => null,
 }));
 

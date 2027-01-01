@@ -16,7 +16,7 @@ export function UnsavedChangesDialog({
   onCancel,
 }: UnsavedChangesDialogProps) {
   return (
-    <Dialog open={open} onClose={onCancel} hasCloseButton={false} size="s">
+    <Dialog open={open} onOpenChange={(nextOpen) => { if (!nextOpen) onCancel(); }} hasCloseButton={false} maxWidth="s">
       <Dialog.Header caption="Unsaved Changes" />
       <Dialog.Body>
         <div className="unsaved-dialog-body">
